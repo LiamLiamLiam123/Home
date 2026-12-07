@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0d0c">
+<meta name="description" content="The personal developer portfolio of LiamLiamLiam123.">
+<title>LiamLiamLiam123 — Developer</title>
+<style>
+:root{--bg:#0b0d0c;--panel:#121614;--panel2:#171d19;--line:#26332b;--green:#00ff7b;--muted:#8b9a90;--white:#eff8f1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{height:76px;border-bottom:1px solid #ffffff12;display:flex;align-items:center;position:sticky;top:0;background:#0b0d0ce8;backdrop-filter:blur(16px);z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.7px;font-size:18px}.brand span{color:var(--green)}nav{display:flex;gap:30px;color:#a9b5ad;font-size:14px}nav a:hover{color:var(--green)}
+.github-btn,.primary{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid #00ff7b66;background:#00ff7b;color:#07110b;padding:11px 17px;border-radius:8px;font-weight:750;font-size:14px;transition:.2s}.github-btn:hover,.primary:hover{transform:translateY(-2px);box-shadow:0 8px 30px #00ff7b25}
+.hero{padding:112px 0 100px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:520px;height:520px;right:-130px;top:-170px;background:radial-gradient(circle,#00ff7b12,transparent 68%);pointer-events:none}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--green);font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:800}.dot{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 14px var(--green)}
+h1{font-size:clamp(48px,8vw,88px);line-height:1.02;letter-spacing:-5px;margin:25px 0 22px;max-width:850px}h1 span{color:var(--green)}.intro{font-size:18px;color:#a4b0a8;max-width:590px;margin:0 0 32px}.actions{display:flex;gap:13px;flex-wrap:wrap}.secondary{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border:1px solid var(--line);border-radius:8px;color:#dce8df;font-size:14px;font-weight:650}.secondary:hover{border-color:var(--green);color:var(--green)}
+.terminal{margin-top:70px;max-width:660px;border:1px solid var(--line);background:#0e1210;border-radius:12px;overflow:hidden;box-shadow:0 25px 80px #0005}.terminal-top{height:39px;border-bottom:1px solid #ffffff10;display:flex;align-items:center;padding:0 14px;gap:7px}.traffic{width:8px;height:8px;border-radius:50%;background:#435148}.terminal-label{margin-left:8px;color:#6f7d73;font:11px ui-monospace,monospace}.terminal-body{padding:20px 22px;font:13px/2 ui-monospace,SFMono-Regular,monospace;color:#a6b4aa}.prompt{color:var(--green)}.command{color:#f0f7f1}
+section{padding:76px 0;border-top:1px solid #ffffff0c}.section-top{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:30px}.kicker{color:var(--green);font:700 11px ui-monospace,monospace;letter-spacing:2px;text-transform:uppercase}h2{font-size:34px;letter-spacing:-1.5px;margin:7px 0 0}.section-note{color:var(--muted);font-size:13px}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:22px}.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:25px}.card p{color:#a5b2a9;margin:8px 0 0}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px}.stat strong{display:block;font-size:27px;color:var(--green);letter-spacing:-1px}.stat span{font-size:12px;color:var(--muted)}
+.repo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.repo{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:20px;display:flex;flex-direction:column;min-height:190px;transition:.2s}.repo:hover{transform:translateY(-4px);border-color:#00ff7b88}.repo-title{display:flex;align-items:center;gap:9px;font-weight:750;color:#eaf5ec;overflow-wrap:anywhere}.repo-title svg{color:var(--green);flex:none}.repo p{color:#94a198;font-size:13px;margin:13px 0 20px;flex:1}.repo-meta{display:flex;gap:16px;flex-wrap:wrap;color:#829087;font-size:11px}.language-dot{width:7px;height:7px;display:inline-block;border-radius:50%;background:var(--green);margin-right:5px}.loading,.empty{grid-column:1/-1;padding:30px;border:1px dashed var(--line);border-radius:10px;color:var(--muted);text-align:center}
+footer{border-top:1px solid #ffffff12;padding:28px 0;color:#77847b;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot b{color:var(--green)}
+@media(max-width:760px){nav{gap:15px}.nav>.github-btn{display:none}.hero{padding:85px 0 70px}h1{letter-spacing:-3px}.about-grid{grid-template-columns:1fr}.repo-grid{grid-template-columns:repeat(2,1fr)}.section-top{align-items:start;flex-direction:column}}
+@media(max-width:500px){.wrap{width:min(100% - 28px,1120px)}nav{gap:12px;font-size:12px}.brand{font-size:15px}.repo-grid{grid-template-columns:1fr}.hero{padding-top:70px}.intro{font-size:16px}.terminal{margin-top:48px}section{padding:60px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home">LLL<span>123</span><span style="color:#eff8f1">.</span></a>
+<nav><a href="#about">About</a><a href="#projects">Projects</a></nav>
+<a class="github-btn" href="https://github.com/LiamLiamLiam123" target="_blank" rel="noreferrer">GitHub ↗</a>
+</div></header>
+<main>
+<section class="hero" id="home" style="border:0">
+<div class="wrap">
+<div class="eyebrow"><i class="dot"></i> Developer portfolio</div>
+<h1>Building things.<br><span>Breaking limits.</span></h1>
+<p class="intro">Hey, I'm <strong style="color:#eff8f1">Liam</strong>. Welcome to my corner of the internet. I experiment with code, build projects and turn random ideas into real things.</p>
+<div class="actions"><a class="primary" href="#projects">Explore my projects ↓</a><a class="secondary" href="https://github.com/LiamLiamLiam123" target="_blank" rel="noreferrer">View GitHub ↗</a></div>
+<div class="terminal">
+<div class="terminal-top"><i class="traffic"></i><i class="traffic"></i><i class="traffic"></i><span class="terminal-label">liam@portfolio ~</span></div>
+<div class="terminal-body"><div><span class="prompt">➜</span> <span class="command">whoami</span></div><div>LiamLiamLiam123</div><div><span class="prompt">➜</span> <span class="command">cat interests.txt</span></div><div>coding · technology · making cool stuff</div><div><span class="prompt">➜</span> <span class="command">echo "Let's build something."</span></div><div style="color:var(--green)">Let's build something.</div></div>
+</div>
+</div>
+</section>
+<section id="about"><div class="wrap">
+<div class="section-top"><div><div class="kicker">01 / About</div><h2>A little about me.</h2></div></div>
+<div class="about-grid">
+<div class="card"><div class="kicker">THE DEVELOPER</div><p>I'm Liam, online as <strong style="color:#eff8f1">LiamLiamLiam123</strong>. I enjoy exploring technology, experimenting with software and creating projects that are actually fun to use. This site pulls public profile information and repositories straight from GitHub.</p></div>
+<div class="stats">
+<div class="stat"><strong id="repos">—</strong><span>Public repositories</span></div>
+<div class="stat"><strong id="followers">—</strong><span>Followers</span></div>
+<div class="stat"><strong id="following">—</strong><span>Following</span></div>
+<div class="stat"><strong id="stars">—</strong><span>Repository stars</span></div>
+</div>
+</div>
+</div></section>
+<section id="projects"><div class="wrap">
+<div class="section-top"><div><div class="kicker">02 / Selected work</div><h2>Projects & experiments.</h2></div><span class="section-note">Live from GitHub</span></div>
+<div class="repo-grid" id="repoGrid"><div class="loading">Loading public repositories...</div></div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> <b>LiamLiamLiam123</b></span><span>Built with code & a little curiosity.</span><a href="#home">Back to top ↑</a></div></footer>
+<script>
+const username="LiamLiamLiam123";
+document.getElementById("year").textContent=new Date().getFullYear();
+const number=n=>new Intl.NumberFormat().format(n||0);
+async function loadGithub(){
+ const grid=document.getElementById("repoGrid");
+ try{
+  const [uRes,rRes]=await Promise.all([
+   fetch(`https://api.github.com/users/${username}`),
+   fetch(`https://api.github.com/users/${username}/repos?sort=updated&per_page=100`)
+  ]);
+  if(!uRes.ok) throw new Error(uRes.status===404?"GitHub profile not found.":"GitHub API is temporarily unavailable. Please try again later.");
+  const user=await uRes.json(); const repos=rRes.ok?await rRes.json():[];
+  document.getElementById("repos").textContent=number(user.public_repos);
+  document.getElementById("followers").textContent=number(user.followers);
+  document.getElementById("following").textContent=number(user.following);
+  document.getElementById("stars").textContent=number(repos.reduce((sum,r)=>sum+r.stargazers_count,0));
+  const sorted=repos.filter(r=>!r.fork).sort((a,b)=>new Date(b.pushed_at||b.updated_at)-new Date(a.pushed_at||a.updated_at)).slice(0,9);
+  if(!sorted.length){grid.innerHTML='<div class="empty">No public projects to show yet. Check back soon.</div>';return;}
+  grid.innerHTML=sorted.map(r=>`
+   <a class="repo" href="${r.html_url}" target="_blank" rel="noreferrer">
+    <div class="repo-title"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>${escapeHtml(r.name)}</div>
+    <p>${escapeHtml(r.description||"A project by LiamLiamLiam123.")}</p>
+    <div class="repo-meta"><span>${r.language?`<i class="language-dot"></i>${escapeHtml(r.language)}`:"Code"}</span><span>★ ${number(r.stargazers_count)}</span><span>⑂ ${number(r.forks_count)}</span></div>
+   </a>`).join("");
+ }catch(e){grid.innerHTML=`<div class="empty">${escapeHtml(e.message)}<br><br><a style="color:var(--green)" href="https://github.com/${username}" target="_blank" rel="noreferrer">Visit the GitHub profile ↗</a></div>`;}
+}
+function escapeHtml(value){return String(value).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+loadGithub();
+</script>
+</body>
+</html>
